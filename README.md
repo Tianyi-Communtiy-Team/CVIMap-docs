@@ -23,8 +23,7 @@ pnpm docs:build    # 构建静态文件到 docs/.vuepress/dist
 
 ## 许可证
 
-- 本仓库源代码采用 [GNU GPL-3.0](./LICENSE)。
-- 文档内容采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（与站点页脚声明一致）。
+本仓库内容采用 [CC BY 4.0 署名 4.0 国际](./LICENSE)（与站点页脚声明一致）。
 
 ## 相关仓库
 

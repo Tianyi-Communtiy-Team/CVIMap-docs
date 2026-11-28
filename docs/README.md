@@ -15,8 +15,8 @@ config:
         value: 255
         offset: 10
     hero:
-      name: 中文 VOCALOID 资讯地图
-      text: 中文 VOCALOID 资讯地图文档站
+      name: 小洛查
+      text: 小洛查文档站
       actions:
         - theme: brand
           text: 快速开始

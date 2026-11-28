@@ -16,7 +16,7 @@ permalink: /docs/android/
 
 ==[立即下载](https://update.map.ltycommunity.cn)==
 
-由于安卓端和网页端源码并非全部开源，以下的仓库为 CVIMap 基础逻辑核心**PHP+MySQL**版本，或许能给你一点帮助。我们鼓励多多上传 PR，如果你的 PR 经审核通过，你的名字将在==[鸣谢列表](https://map.ltycommunity.cn/thanks.php)==中展示。遇到问题而且由于闭源源码无法修复的，请阅读 ==[上文有关 Bug 反馈的介绍](../docs/android/#bug-反馈须知)==。
+由于安卓端和网页端源码并非全部开源，以下的仓库为 小洛查 基础逻辑核心**PHP+MySQL**版本，或许能给你一点帮助。我们鼓励多多上传 PR，如果你的 PR 经审核通过，你的名字将在==[鸣谢列表](https://map.ltycommunity.cn/thanks.php)==中展示。遇到问题而且由于闭源源码无法修复的，请阅读 ==[上文有关 Bug 反馈的介绍](../docs/android/#bug-反馈须知)==。
 
 <script setup>
 import RepoCard from 'vuepress-theme-plume/features/RepoCard.vue'

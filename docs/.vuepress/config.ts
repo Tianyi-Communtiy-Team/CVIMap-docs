@@ -5,8 +5,8 @@ import { plumeTheme } from 'vuepress-theme-plume'
 export default defineUserConfig({
   base: '/',
   lang: 'zh-CN',
-  title: '中文 VOCALOID 资讯地图',
-  description: '中文 VOCALOID 资讯地图文档站',
+  title: '小洛查',
+  description: '小洛查文档站',
   bundler: viteBundler({
   viteOptions: {
     server: {

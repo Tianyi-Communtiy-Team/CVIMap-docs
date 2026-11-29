@@ -1,4 +1,4 @@
-# CVIMap-docs
+# LuluCha-docs
 
 小洛查的官方文档站源码，欢迎访问线上地址：<https://docs.ltycommunity.cn>。
 
